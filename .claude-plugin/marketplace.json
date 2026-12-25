@@ -1,0 +1,6 @@
+{
+  "name": "mobile-publish-skills",
+  "owner": { "name": "aristidew1" },
+  "description": "App Store and Google Play publishing skills, kept in sync with their upstream projects.",
+  "plugins": [{ "name": "mobile-publish", "source": "./" }]
+}

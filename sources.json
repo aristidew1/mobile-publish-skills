@@ -1,0 +1,20 @@
+[
+  {
+    "name": "app-store-connect-cli-skills",
+    "repo": "rorkai/app-store-connect-cli-skills",
+    "copy": { "skills": "skills" }
+  },
+  {
+    "name": "gplay-cli-skills",
+    "repo": "tamtom/gplay-cli-skills",
+    "copy": { "skills": "skills" }
+  },
+  {
+    "name": "app-store-review-skill",
+    "repo": "safaiyeh/app-store-review-skill",
+    "copy": {
+      "SKILL.md": "skills/app-store-review/SKILL.md",
+      "rules": "skills/app-store-review/rules"
+    }
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "mobile-publish",
+  "description": "Publish iOS and Android apps: App Store Connect and TestFlight (asc), Google Play (gplay), and an App Review check before submission.",
+  "author": { "name": "aristidew1" },
+  "keywords": ["app-store-connect", "testflight", "google-play", "app-review", "ios", "android"]
+}
